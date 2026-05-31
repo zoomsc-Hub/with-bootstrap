@@ -1,0 +1,9 @@
+.fix-height {
+  height: 300px;
+  object-fit: cover;
+  object-position: center;
+}
+
+body {
+  background-color: #1F2937;
+}
